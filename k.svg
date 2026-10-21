@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@700&amp;display=swap');
+  </style>
+  <rect width="100" height="100" fill="transparent"></rect>
+  <text x="60" y="58" text-anchor="middle" dominant-baseline="middle" font-family="'Host Grotesk', sans-serif" font-weight="500" font-size="90" fill="#ffffff">k.</text>
+</svg>
+
+
