@@ -1,5 +1,3 @@
-# Crawlers only read /robots.txt at the host root; this file documents intent for /darioamodei/.
-# Preview pages also carry <meta name="robots" content="noindex,nofollow">.
 User-agent: *
-Disallow: /darioamodei/_preview/
+Allow: /darioamodei/
 Sitemap: https://pkusi.com/darioamodei/sitemap.xml

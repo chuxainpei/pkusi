@@ -1,9 +1,5 @@
-// Behaviours ported from the original site (see research/REA.md, "Interactive elements").
-// No dependencies, no analytics.
 (function () {
   var root = document.documentElement
-
-  // 1. dark-mode toggle (same localStorage key as the original: "darkMode")
   var toggle = document.querySelector('.switch .checkbox')
   if (toggle) {
     toggle.checked = root.getAttribute('data-color-mode') === 'dark'
@@ -13,8 +9,6 @@
       try { localStorage.setItem('darkMode', String(dark)) } catch (e) {}
     })
   }
-
-  // 2. home intro "更多" expander (mobile only via CSS)
   var more = document.querySelector('.intro .more')
   if (more) {
     more.addEventListener('click', function (e) {
@@ -22,8 +16,6 @@
       more.closest('.intro').setAttribute('data-expanded', '')
     })
   }
-
-  // 3. contents (TOC): fixed column on desktop, overlay <=991px
   var btn = document.querySelector('.contentsButton')
   var nav = document.getElementById('contents')
   var mq = window.matchMedia('(max-width: 991px)')
@@ -38,7 +30,6 @@
     btn.addEventListener('click', function () { setOpen(nav.getAttribute('data-open') !== 'true') })
     nav.addEventListener('click', function (e) { if (e.target.closest('a') && mq.matches) setOpen(false) })
     mq.addEventListener('change', function () { setOpen(!mq.matches) })
-    // highlight the current section
     var links = nav.querySelectorAll('.contentsLink')
     var heads = Array.prototype.map.call(links, function (a) { return document.getElementById(decodeURIComponent(a.hash.slice(1))) })
     function current() {
@@ -48,8 +39,6 @@
     }
     window.addEventListener('scroll', current, { passive: true }); current()
   }
-
-  // 4. sticky header hides on scroll-down (<=991px)
   var header = document.querySelector('.site-header')
   var lastY = window.scrollY
   window.addEventListener('scroll', function () {
@@ -59,8 +48,6 @@
     else header.removeAttribute('data-hidden')
     lastY = y
   }, { passive: true })
-
-  // 5. footnote tooltips: clicking a ref dismisses its tooltip until the pointer leaves
   document.querySelectorAll('.ref').forEach(function (ref) {
     ref.addEventListener('click', function () { ref.setAttribute('data-dismissed', '') })
     ref.addEventListener('mouseleave', function () { ref.removeAttribute('data-dismissed') })
