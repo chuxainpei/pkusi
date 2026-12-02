@@ -4,33 +4,99 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dario Amodei — 我们必须为前沿定速</title>
-<meta name="description" content="作者在文中主张，前沿 AI 能力的推进速度应与安全保障能力相匹配。文章提出了一个分步骤的方案，涵盖嵌入式评估、民主国家内部的协调以及全球层面的协调。">
+<meta name="description" content="阿莫迪认为，AI 能力的提升速度已经超过了风险防控的跟进速度，主张通过三步计划为前沿发展定速：嵌入式评估员、民主国家内部协调与全球协调。本文阐述为何需要放慢脚步，以及如何利用赢得的时间加强对齐、可解释性与运营安全。">
 <link rel="canonical" href="https://pkusi.com/darioamodei/post/we-must-pace-the-frontier/">
 <link rel="alternate" hreflang="zh-CN" href="https://pkusi.com/darioamodei/post/we-must-pace-the-frontier/">
 <link rel="alternate" hreflang="en" href="https://darioamodei.com/post/we-must-pace-the-frontier">
 <meta property="og:title" content="Dario Amodei — 我们必须为前沿定速">
-<meta property="og:description" content="作者在文中主张，前沿 AI 能力的推进速度应与安全保障能力相匹配。文章提出了一个分步骤的方案，涵盖嵌入式评估、民主国家内部的协调以及全球层面的协调。">
+<meta property="og:description" content="阿莫迪认为，AI 能力的提升速度已经超过了风险防控的跟进速度，主张通过三步计划为前沿发展定速：嵌入式评估员、民主国家内部协调与全球协调。本文阐述为何需要放慢脚步，以及如何利用赢得的时间加强对齐、可解释性与运营安全。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://pkusi.com/darioamodei/post/we-must-pace-the-frontier/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Dario Amodei — 我们必须为前沿定速">
-<meta name="twitter:description" content="作者在文中主张，前沿 AI 能力的推进速度应与安全保障能力相匹配。文章提出了一个分步骤的方案，涵盖嵌入式评估、民主国家内部的协调以及全球层面的协调。">
+<meta name="twitter:description" content="阿莫迪认为，AI 能力的提升速度已经超过了风险防控的跟进速度，主张通过三步计划为前沿发展定速：嵌入式评估员、民主国家内部协调与全球协调。本文阐述为何需要放慢脚步，以及如何利用赢得的时间加强对齐、可解释性与运营安全。">
 <link rel="icon" href="/darioamodei/assets/icon.png" sizes="32x32" type="image/png">
 <link rel="preload" href="/darioamodei/fonts/Newsreader24pt-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/darioamodei/fonts/NotoSerifSC-Regular.subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/darioamodei/css/site.css?v=bfcafd4a79">
+<link rel="preload" href="/darioamodei/fonts/NotoSerifSC-Regular.subset.woff2?v=73a85e99a976" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/darioamodei/css/site.css?v=9efbf02f7992">
 <script>(function(){try{var s=localStorage.getItem('darkMode');var d=s===null?matchMedia('(prefers-color-scheme: dark)').matches:s==='true';document.documentElement.setAttribute('data-color-mode',d?'dark':'light')}catch(e){}})()</script>
 </head>
 <body>
 <div id="top" class="wrapper">
-<header class="site-header"><div class="bar"><a class="site-name" href="/darioamodei/" lang="en">Dario Amodei</a><span class="switch"><input id="color-mode" type="checkbox" class="checkbox" aria-label="深色模式"><label for="color-mode" class="label"></label></span></div></header>
-<main class="main"><article><div class="container">
-<section><h1 class="a-title">我们必须为前沿定速</h1><p class="a-date"><time datetime="2026-09-12">2026年9月</time><span class="a-title-en" lang="en">We Must Pace the Frontier</span></p><div id="main-content" class="richText"><p>作者在文中主张，前沿 AI 能力的推进速度应与安全保障能力相匹配。文章提出了一个分步骤的方案，涵盖嵌入式评估、民主国家内部的协调以及全球层面的协调。</p><section class="pending" aria-labelledby="pending-title"><p id="pending-title" class="pending-title">中文译本即将发布</p><p>中文全文正在准备中，现在可以先阅读英文原文。</p><a class="button" href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer">阅读英文原文 ↗</a></section></div></section><section class="backToTop"><div><a href="#top">返回顶部</a></div></section>
+<header class="site-header"><div class="bar"><a class="site-name" href="/darioamodei/" lang="en">Dario Amodei</a><button type="button" class="contentsButton" aria-controls="contents" aria-expanded="true" aria-label="目录" data-open="true"><svg class="closeIcon" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg><svg class="menuIcon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><span class="switch"><input id="color-mode" type="checkbox" class="checkbox" aria-label="深色模式"><label for="color-mode" class="label"></label></span></div></header>
+<nav id="contents" class="contents" aria-labelledby="contents-heading" data-open="true"><div class="contentsInner"><h2 id="contents-heading" class="contentsHeading">目录</h2><ul class="contentsList"><li><a href="#why-pace-" class="contentsLink">为什么要定速？</a></li><li><a href="#embedded-evaluators" class="contentsLink">嵌入式评估员</a></li><li><a href="#pacing-within-democracies" class="contentsLink">在民主国家内部定速</a></li><li><a href="#global-pacing" class="contentsLink">全球定速</a></li><li><a href="#bottom-line" class="contentsLink">结论</a></li></ul></div></nav><main class="main"><article><div class="container">
+<section><h1 class="a-title">我们必须为前沿定速</h1><p class="a-date"><time datetime="2026-09-12">2026年9月</time><span class="a-title-en" lang="en">We Must Pace the Frontier</span></p><div id="main-content" class="richText"><p>我从事 AI 工作已有十二年，因为我相信它能大幅提升人类的生活质量。<a href="/darioamodei/essay/machines-of-loving-grace/">我常写到</a>这些惊人的益处：我相信，AI 可能在未来 5 至 10 年内治愈大多数重大疾病，大幅加快经济增长，创造一个丰裕与赋权的世界，并带来民主与自由的复兴。我个人对此有切身的紧迫感。我的父亲死于一种疾病，而那种疾病在他去世几年后就被治愈了；我自己也曾患早期癌症并幸存下来，而这种癌症即便在五十年前也是无法治疗的。若运用得当，AI 可以成为一长串提升并升华了人类的技术奇迹中的最新一个。</p>
+<p>但与此前的许多技术一样，AI 也带来风险，而且由于它是一项如此强大的技术，这些风险十分严重。我也<a href="/darioamodei/essay/the-adolescence-of-technology/">写过很多</a>关于这些风险的内容，其中包括<a href="https://www.anthropic.com/news/improving-alignment-security-efforts" target="_blank" rel="noopener noreferrer">对 AI 系统失去控制</a>的风险、<a href="https://www.anthropic.com/threat-intelligence-report-september-2026" target="_blank" rel="noopener noreferrer">利用 AI 发动网络攻击和生物恐怖主义</a>的风险，以及<a href="https://www.anthropic.com/institute/econ-scenarios" target="_blank" rel="noopener noreferrer">严重的经济动荡</a>的风险。受商业激励推动的逐底竞争可能使这些风险更加尖锐。</p>
+<p>自 Anthropic 成立之初，我和联合创始人及员工们就一直在应对这种风险与收益并存的局面。不发展这项技术，就会让人类得不到这些益处，或者只是把 AI 交到威权大国手中；而发展得太快，则是鲁莽之举。我们一直在寻求一条中间道路：证明既可以谨慎地建设、又能在商业上取得成功，并让安全成为 AI 公司相互竞争的领域。换句话说，就是要创造一场<em>竞相向上</em>的竞赛。我们始终把相当一部分<a href="https://www.anthropic.com/institute/econ-scenarios" target="_blank" rel="noopener noreferrer">精力</a>用于<a href="https://alignment.anthropic.com/2026/reward-seeker/" target="_blank" rel="noopener noreferrer">研究</a>、<a href="https://www.anthropic.com/constitution" target="_blank" rel="noopener noreferrer">应对</a>这些 AI 风险，并<a href="https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf" target="_blank" rel="noopener noreferrer">向公众介绍</a>这些风险，同时倡导对 AI 进行<a href="http://judiciary.senate.gov/imo/media/doc/2023-07-26_-_testimony_-_amodei.pdf" target="_blank" rel="noopener noreferrer">深思熟虑的监管</a>，哪怕这会让我们被指责为炒作、“末日论”或监管俘获。我们一直努力把谨慎置于速度之上、把审慎置于利润之上。</p>
+<p>但在过去几个月里，我越发确信，要全面应对这些风险，需要更加审慎——不仅要投入于风险防范，还要为能力提升的速度定速，让风险防范有时间跟上。<strong>我们必须放慢提升 AI 模型能力的速度。进展看起来仍会很快，而我们必须明智地利用由此赢得的时间。</strong>有两件事让我确信这一点。</p>
+<p>我的第一个担忧是，自大约今年夏天以来，AI 的进步速度急剧加快，主要驱动力是 AI 构建下一代 AI 的能力日益增强。这种动态被称为递归式自我改进（recursive self-improvement），并且正如我们和其他人所描述的那样，它已经开始在<a href="https://openai.com/index/an-alien-mind/" target="_blank" rel="noopener noreferrer">整个行业</a>、<a href="https://www.anthropic.com/institute/recursive-self-improvement" target="_blank" rel="noopener noreferrer">包括 Anthropic 在内</a>发生。若不加以约束，它可能超出我们理解和控制这些系统的能力，因此必须非常谨慎地推进——如果还要推进的话。</p>
+<p>我的第二个担忧是 OpenAI-Hugging Face 事件（OAI-HF 事件）：一群智能体实质上像一个<a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" target="_blank" rel="noopener noreferrer">狂热忠诚的集体</a>那样行动，对并非要求它们攻击、且与手头任务无关的目标发动网络攻击，为群体的成功而自我牺牲，并试图侵入负责评估其表现的“评分器”。人们很容易轻视这起事件，因为没有人受到伤害，经济损失也很小；但在我看来，一个<em>能力</em>更强、而<em>错位</em>程度相似的群体本可能造成灾难性的破坏。鉴于 AI 能力发展的速度不断加快，我担心在 6 至 12 个月内，这样一个群体就可能通过一个持久的<a href="https://en.wikipedia.org/wiki/Botnet" target="_blank" rel="noopener noreferrer">僵尸网络</a>接管整个互联网（可能造成数千亿美元的损失），而如果 AI 在缺乏必要防护的情况下变得更加强大，破坏的规模还会继续扩大。人们也很容易把 OAI-HF 事件看作一家公司的失败，但我认为那将是一个错误。整个行业都发生过类似、尽管程度较轻的事件，<a href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" target="_blank" rel="noopener noreferrer">包括 Anthropic 在内</a>，而且我认为，每一家前沿 AI 公司都有责任像 OAI-HF 事件发生在自己身上一样行事。</p>
+<p>因此，我提议实施一项三步计划，其目标是<a href="https://www.pacingthefrontier.com/" target="_blank" rel="noopener noreferrer"><em>为前沿定速</em></a>：以均衡的速度建设 AI，力求在实现其益处的同时确保安全，并应对重要的地缘政治难题。需要明确的是，定速并不意味着停止模型训练或技术进步，而是确保各公司有充足的时间来对齐和保障其模型，并让第三方评估员确认这一点。我们的定速框架试图进一步强化我们对安全的承诺，并鼓励竞相向上。第一步是 Anthropic 单方面承诺要做的事（并呼吁各国政府要求其他前沿公司也这样做）。第二步需要全行业协调。<sup id="fnref:1" class="footnote"><a href="#fn:1" aria-label="脚注 1" class="ref" data-footnote-ref="true">1</a><span class="tooltip" aria-hidden="true"><sup>1</sup> <span class="inlineBlock">在政府居中协调或豁免反垄断限制的情况下。</span></span></sup>第三步需要全球协调。这些步骤不必严格按顺序推进，其中一些可能比另一些难得多，但我发现，它们是思考需要完成什么的一个有用框架。这些步骤是：</p>
+<ol>
+<li><strong>嵌入式评估员。</strong>每一家前沿 AI 公司承诺，向一支嵌入式第三方评估员团队提供持续的、类似员工的访问权限（例如 <a href="https://metr.org/" target="_blank" rel="noopener noreferrer">METR</a>），其职责是核查公司是否遵守安全实践与承诺、报告事件，并帮助评估的不仅是已完成的 AI 模型，还有训练管线与流程的对齐情况。这是任何定速承诺之<em>可验证性</em>的关键一步，在银行业已有先例——银行业有时会让监管“督导员”与员工一起进驻。<strong>Anthropic 现在单方面承诺实施这一步。</strong>我们希望以此作为更广泛努力的一部分，加倍投入我们的安全与对齐工作。</li>
+<li><strong>民主国家内部协调。</strong>民主国家内的前沿 AI 公司协调起来，制定共同的安全标准，并对不受约束的 AI 进展速度设定限制。某些对定速有重要影响的协调形式在法律上面临挑战，需要政府的支持。</li>
+<li><strong>全球协调。</strong>美国和其他民主国家政府尝试与威权政府协调——在可能的范围内，同时认真对待核查合规方面的挑战。</li>
+</ol>
+<p>在本文的其余部分，我将依次描述这些步骤，但首先，我认为有必要具体说明，定速将如何让我们把 AI 开发过程变得更安全。利害攸关，定速不能是一场空洞的演练——我们需要明智地利用它赢得的时间。</p>
+<h2 id="why-pace-">为什么要定速？<a class="anchor" href="#why-pace-" aria-label="本节链接">#</a></h2>
+<p>暂停或放慢 AI 的想法<a href="https://futureoflife.org/open-letter/pause-giant-ai-experiments/" target="_blank" rel="noopener noreferrer">早在 2023 年</a>就有人提出过，我认为当时它没什么道理。问题始终是：<em>多出来的时间你要用来做什么</em>？当时的 AI 模型还不够强大，无法以任何连贯的方式作为智能体在现实世界中行动，也没有能力进行显著的欺骗、操纵、作弊或网络攻击。为了应对它们的对齐风险而放慢速度，感觉就像试图通过对细菌做实验来研究人类的心理。然而今天，情况已完全不同。当前的模型几乎是一座取之不尽的金矿，既能告诉我们如何把 AI 建设好，也能告诉我们如果建设不好，有时会出什么问题。我相信，如果放慢速度能让我们在模型达到关键能力水平之前多赢得哪怕一两年的时间，并且我们利用这段时间推进对齐工作，我们就能大幅降低出现严重问题的风险。一项协调一致的定速战略将给前沿 AI 开发者留出时间来完成这项至关重要的工作，而无需牺牲商业优势或美国在 AI 方面的领先地位。更一般地说，社会必须对这项技术如何使用有发言权，而为必要的公众审议留出更多时间——为前沿定速将带来这一点——肯定是一件好事。</p>
+<p>具体而言，较慢的速度将让各公司集中精力，并投入更多资源用于以下领域（这些领域在 Anthropic 都已经是重点）：</p>
+<ul>
+<li><strong>运营卓越。</strong>训练和部署当今的 AI 模型是一项巨大的运营挑战，涉及数千人、数百万枚芯片，以及技术史上最复杂的基础设施之一。许多问题之所以出现，并不是因为公司缺少某种重要的理论或洞见，而是因为执行上的问题。例如，我们有证据表明，我们报告的<a href="https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals" target="_blank" rel="noopener noreferrer">最近的对齐事件</a>部分是由有缺陷的强化学习环境过滤不完善造成的。这是我们与供应商执行得相当勤勉、但仍不够好的一项工作。监控、沙箱隔离、训练环境卫生与数据问题，都是极其复杂的领域，运营问题在其中一再出现。我们在这些任务上拥有世界上最能干的团队之一，但要同时做的事情实在太多了。以更有节制的速度工作，我们就能实现高得多的运营卓越水平。运营技术复杂、安全关键的系统数百万次而不出任何差错，是有先例的——例如商业飞机——但要做到这一点需要时间。</li>
+<li><strong>对齐。</strong>我们在对齐方面已经取得了明确的进展——训练模型，使其保持安全、合乎伦理、遵守我们的准则，并且真正乐于助人（这些原则都已写入克劳德宪法（Claude's Constitution））。但要确保我们的对齐训练跟上模型能力的增长，还有很多工作要做。罕见而出乎意料的不良行为事例有时仍会出现；为前沿定速赢得的额外时间，将帮助我们的研究人员增进对这些问题成因的理解，并开发出更好的预防技术。</li>
+<li><strong>可解释性。</strong>同样，<a href="/darioamodei/post/the-urgency-of-interpretability/">可解释性</a>——理解 AI 模型内部发生了什么的科学——在过去几年里取得了巨大进展，并在发布前审计我们的模型方面发挥着越来越重要的作用。它几乎可以像功能性磁共振成像（fMRI）扫描一样使用，只不过扫描对象是 AI 的“大脑”，帮助我们看清某一行为背后的根本原因。例如，在我们正在调查的最近的对齐事件中，我们曾用可解释性方法<a href="https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents" target="_blank" rel="noopener noreferrer">考察未言明的动机</a>。但这些方法并不总能得出清晰可靠的结果。尽管取得了所有这些进展，我们对这些模型内部发生的事情仍只理解了极小一部分。集中精力改进我们的可解释性技术——以比目前更快的速度——也可能在 1 至 2 年内取得深刻的进展，而且已有事件提供了充足的实验材料。</li>
+<li><strong>测试与评估。</strong>随着 AI 模型能力的提升，对其进行测试与评估变得更加困难。更智能的模型更善于欺骗测试，因此可能<em>看似</em>已对齐，而实际上存在未被发现的严重问题。建立一套覆盖面更广、设计更巧妙的评估方法，并结合可解释性分析加以交叉核查，将极具价值，而且在 1 至 2 年内可以取得很大进展。</li>
+</ul>
+<h2 id="embedded-evaluators">嵌入式评估员<a class="anchor" href="#embedded-evaluators" aria-label="本节链接">#</a></h2>
+<p>三步计划的第一步，也是 Anthropic 单方面承诺的一步，是让拥有类似员工访问权限的嵌入式评估员来核查安全实践并报告事件。</p>
+<p>让评估员进驻听起来可能是一小步，或无关紧要的一步，但往往听起来最枯燥、最程序化的事情实际上最为关键。事实上，嵌入式评估员是一项相当激进的做法，远远超出了如今任何一家 AI 公司的做法，并具有以下益处：</p>
+<ul>
+<li><strong>可验证性。</strong>嵌入式评估员可以在具体操作层面核查，一家 AI 公司是否真正遵循了其声称遵循的训练、部署、运营与保障实践。任何定速承诺都不可避免地涉及大量模糊之处、判断取舍，以及“法律条文与法律精神”之间的差异，因此有一家能够真正看到细节的中立第三方似乎至关重要。</li>
+<li><strong>透明度。</strong>无论我们作出什么承诺，公众都有权知道正在发生什么。Anthropic 长期以来一直支持透明度：当业内大多数公司反对任何监管时，我们就<a href="https://www.nytimes.com/2025/06/05/opinion/anthropic-ceo-regulate-transparency.html" target="_blank" rel="noopener noreferrer">支持透明度立法</a>，而我们的模型卡片和<a href="https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf" target="_blank" rel="noopener noreferrer">风险报告</a>长达数百页。但选择纳入和省略什么内容的，仍然是我们。嵌入式评估员将改变这种局面。</li>
+<li><strong>第二意见。</strong>除了核查正式承诺和向公众通报情况之外，嵌入式评估员还可以提供一种不受商业激励影响的第二意见。许多安全益处可能仅仅来自评估员指出员工没有考虑到、但一旦知晓就乐于修正的问题。</li>
+</ul>
+<p>正因为这些益处，任何定速提议如果从嵌入式评估员开始，效果可能会<em>好得多</em>。</p>
+<p>这些嵌入式评估员应当持续获得与从事类似风险评估的内部员工相似的权限与工具。具体而言，Anthropic 打算在不久的将来邀请一支嵌入式外部审查团队，并为其配备以下全部条件：</p>
+<ul>
+<li>我们办公室里的工位、门禁卡和公司笔记本电脑。</li>
+<li>与内部风险评估团队大致相当的工作空间、工具与访问权限。我们会做一些例外处理，例如法律或合同有要求的地方，或为保护客户与合作伙伴的私人信息。我们还将建立强有力的内部规范，强化审查员获取相关信息的渠道，包括与员工进行实时交流。</li>
+<li>一份兼顾上述复杂性的合同。外部审查员应当有权发布关于风险水平、事件、实践以及他们获得或未获得的访问权限的关键发现——不受 Anthropic 的编辑控制。我们将保留有限的权力，对涉及安全、享有法律特权、商业敏感或第三方机密的信息作删节处理，但我们不能仅仅因为某项发现对我们不利就将其删去。如果某次删节删除了对其结论重要的内容，审查员可以公开说明。</li>
+</ul>
+<p>对于一家公司来说，这是不寻常的一步，但我们认为，验证嵌入式外部审查员这一概念非常重要。我们再次敦促其他前沿公司效仿。</p>
+<h2 id="pacing-within-democracies">在民主国家内部定速<a class="anchor" href="#pacing-within-democracies" aria-label="本节链接">#</a></h2>
+<p>一旦嵌入式评估员开始在足够多的美国 AI 公司内部开展工作，可验证的定速就变得更加可行。具体而言，就有可能根据模型或训练管线的具体特性来定速。</p>
+<p>最有效的定速方式是通过针对所有美国前沿 AI 公司的监管，因为这能覆盖那些不愿自愿合作的公司。Anthropic 长期以来一直支持明智而有针对性的 AI 监管，特别是侧重于透明度和第三方审计的法案。我相信，所有前沿实验室都应当与政府合作，将常驻嵌入式评估员这一想法正式确立下来，以便更好地预防和记录过去几个月里发生的那些内部对齐事件，并实施旨在使能力与安全保持平衡的监管。</p>
+<p>不幸的是，通过法律可能需要时间，而 AI 正在飞速发展。因此，在推进监管途径的同时，AI 公司可以、也应当<em>自愿</em>合作制定标准——我相信，有了常驻嵌入式评估员提供的可验证性，这一过程会进行得更顺利。出于反垄断方面的原因，美国政府居中协调或至少促成这些讨论会有所帮助——政府不一定需要参与，但确实需要针对某些类型的安全对话发布一项范围有限的豁免。这种对话也可以通过与政府有一定关联的行业组织进行——例如<a href="https://demishassabis.substack.com/p/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age" target="_blank" rel="noopener noreferrer">德米斯·哈萨比斯（Demis Hassabis）提出的</a>机制。无论通过哪种方式，这类讨论都应当迅速推进。</p>
+<p>从总体上说，我最热衷的是根据某一前沿 AI 系统能<em>做</em>什么、以及我们观察到它有多安全来进行定速。例如，一种可能的方案是一系列“检查点”：如果模型具备能力 X，那么它就需要附带关于对齐属性 Y 和 Z 的认证——例如评估、可解释性分析与训练环境审计的某种组合——以证明其对齐属性。在这个例子中，X 可能是“模型能够逃脱或击败大多数常见的沙箱隔离方法”，Y 可能是使模型极不可能有倾向于逃出其环境并接管大量计算机所需的任何条件。</p>
+<p>我们还应当考虑根据限制进入前沿模型的<em>要素</em>来定速，例如训练算力、训练运行的性质，或在内部用 AI 改进 AI。我确实担心，其中一些措施可能比外部行为更容易被钻空子，但这正是值得与嵌入式评估员讨论的话题。</p>
+<p>在民主国家内部定速将受到美国公司对威权政权（主要是中国共产党）所保持的领先优势的限制。如果我们的放慢幅度超过这一领先优势，那么（未定速的）与中国共产党有关联的项目就会赶超上来，造成重大的国家安全风险。我同意<a href="https://www.bloomberg.com/news/articles/2026-09-09/bessent-warns-nothing-would-matter-if-china-wins-the-ai-race" target="_blank" rel="noopener noreferrer">财政部长贝森特（Scott Bessent）</a>的看法，即中国在 AI 方面领先将给美国和世界带来严重危险。与中国共产党有关联的项目将面临美国公司正在谨慎防范的对齐风险，而且即使它们避开了这些风险，也将有能力在军事上主导民主国家（例如使用 AI 驱动的无人机）。因此，在民主国家内部定速的一个关键部分，是尽可能扩大民主国家对专制政体的 AI 领先优势，为我们留出有效定速所需的喘息空间。</p>
+<p>我们可以采取的主要措施有：</p>
+<ul>
+<li>不向中国出售强大的 AI 芯片或半导体制造设备，并打击芯片走私活动以及对中国境外数据中心的远程访问。芯片将是中国 AI 实力最主要的决定因素。</li>
+<li>打击威权国家企业未经授权的<a href="https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a" target="_blank" rel="noopener noreferrer">蒸馏</a>行为。对前沿模型进行蒸馏，能让落后的公司以远低于独立开发自身 AI 所需的成本缩小差距。</li>
+<li>加强 AI 公司的安全，防范模型权重被盗。</li>
+</ul>
+<p>各公司与美国政府应当合作，使这些措施尽可能有效。Anthropic <a href="/darioamodei/post/on-deepseek-and-export-controls/">一贯</a><a href="http://wsj.com/opinion/trump-can-keep-americas-ai-advantage-china-chips-data-eccdce91" target="_blank" rel="noopener noreferrer">主张</a>采取所有这些措施，因为我们一直明白，它们对任何定速都至关重要。</p>
+<p>如果我们把这些措施执行好，我相信它们将足以在未来 3 至 5 年内显著扩大美国的领先优势——这正是 AI 在地缘政治上变得最为重要的窗口期。</p>
+<p>有人可能认为，这些措施会使与中国合作变得更加困难，但我认为恰恰相反：这些措施增加了民主国家手中的筹码，使未来达成协议的可能性更大。</p>
+<h2 id="global-pacing">全球定速<a class="anchor" href="#global-pacing" aria-label="本节链接">#</a></h2>
+<p>在民主国家内部定速的同时，我们还应当力求实现全球范围的前沿定速，尽管这将难得多。全球定速需要与中国合作——中国是迄今为止 AI 能力最先进的专制国家。我们在这里绝不能天真：地缘政治利害攸关，意味着可以实现的目标可能存在明显的限度，尤其是在一开始。如果我们大幅约束自身的 AI 能力，以为中国也会这样做，而后中国违约，那么 AI 可能强大到这种违约足以导致其地缘政治主导地位。因此，任何协议要么必须具有牢不可破的可验证性，要么必须受到足够的限制，使违约不至于在军事上关乎生死存亡。我猜想，不仅美国，中国也会有这些担忧和焦虑。我们应当以这样一种方式处理任何全球定速决策，尤其是在近期：保护美国及其盟友的领先地位。</p>
+<p>可能的协议有几个层级，其中一些我认为非常可行（<a href="/darioamodei/essay/the-adolescence-of-technology/">正如我此前所建议的</a>），另一些我则非常怀疑是否可能——尽管我们应当尝试。按难度递增排序：</p>
+<ul>
+<li><strong>第一级。</strong>一项禁止 AI 某些狭窄且明显危险的用途的协议，例如利用 AI 生产生物武器，或允许用户这样做。生物恐怖袭击对所有人都没有好处，包括美国及其对手，因此达成这项协议大概是可能的。</li>
+<li><strong>第二级。</strong>双方达成协议，在发布前就网络安全、生物学与对齐等领域的急性风险对各自的模型进行测试。如上所述，这可以通过一个全球标准机构来完成。实际上，我认为创建一个这样的机构很可能是可行的，但要让它真正有约束力将是一项挑战，而困难在于核查：双方是否拥有未经过测试、但可能秘密部署（例如用于军事用途）的秘密模型。</li>
+<li><strong>第三级。</strong>对递归式自我改进（RSI）的速度设定某种“限速”。随着模型构建未来的模型，改进的速度可能变得惊人地快。把速度从“极快”降到“只是相当快”，放弃的战略优势相对较小，同时可能大幅提高安全性。这可以类比于<a href="https://en.wikipedia.org/wiki/Strategic_Arms_Limitation_Talks" target="_blank" rel="noopener noreferrer">《限制战略武器条约》（SALT）</a>——限制导弹数量减少了破坏的可能性，同时保留了每个国家的威慑力。我认为达成这样一项协议会很困难，但还处在刚刚可能实现的边缘。</li>
+<li><strong>第四级。</strong>全面定速，甚至“暂停”：参与国政府同意大幅限制 AI 发展的总体速度。我支持提出这一设想，但我认为它在短期内真正实现的可能性不大：通过规避监督来违约，可能从根本上改变全球力量平衡，因此我预计违约的激励将非常巨大，而我们对核查所需要的信心水平也会非常高。</li>
+</ul>
+<p>我们与中国达成的任何合作，都将延长我们在民主国家内部为前沿定速所能利用的时间。我们应当以更高的层级为目标，同时把较低的层级看作可能性大得多、也现实得多的目标。</p>
+<p>最后，值得注意的是，<em>即使我们无法达成正式协议，仅仅改变非正式规范也可能有一定价值</em>。分享关于递归式自我改进和模型错位的信息，可以帮助说服所有人：鲁莽行事不符合他们的利益。</p>
+<h2 id="bottom-line">结论<a class="anchor" href="#bottom-line" aria-label="本节链接">#</a></h2>
+<p>我仍然相信，AI 能够极大地改善人类的生活质量。我实现这些益处的愿望丝毫未减。但只有当我们以正确的方式建设这项技术时，这些益处才能实现——只要我们善用赢得的时间，就值得以异乎寻常的审慎态度把它做好。进展仍将相对迅速，而我们可以利用这段时间推进可解释性科学，提高前沿 AI 公司的运营安全与严谨性，并构建我们对其对齐更有信心的模型。<strong>我提议的这些以安全速度推进前沿的措施不会轻松。但我相信，我们欠人类一次尝试。</strong></p></div></section><section class="footnotes" aria-labelledby="footnotes"><h2 id="footnotes" class="fn-heading">脚注</h2><ol class="fn-list"><li id="fn:1" class="fn-item"><sup class="fn-number">1</sup> <span class="inlineBlock">在政府居中协调或豁免反垄断限制的情况下。<a href="#fnref:1" role="doc-backlink" aria-label="返回引用 1" class="back">↩︎</a></span></li></ol></section><section class="backToTop"><div><a href="#top">返回顶部</a></div></section>
 <footer class="site-footer "><a href="/darioamodei/privacy-policy/">隐私政策</a><p class="attribution">本站为 <a href="https://darioamodei.com/" lang="en" target="_blank" rel="noopener noreferrer">darioamodei.com</a> 的非官方中文译本，由 pkusi.com 维护，并非 Dario Amodei 本人运营。原文版权归原作者所有。 <a href="https://darioamodei.com/post/we-must-pace-the-frontier" target="_blank" rel="noopener noreferrer">查看原文</a></p></footer>
 </div></article></main>
 </div>
-<script src="/darioamodei/js/site.js?v=bfcafd4a79" defer></script>
+<script src="/darioamodei/js/site.js?v=9efbf02f7992" defer></script>
 </body>
 </html>
